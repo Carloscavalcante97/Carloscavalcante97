@@ -1,11 +1,11 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0F172A,55:1E3A8A,100:3C78C8&text=Antonio%20Cavalcante&fontColor=ffffff&fontSize=50&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Full%20Stack%20%C2%B7%20Data%20%C2%B7%20AI&descAlignY=58&descSize=18&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0F172A,55:1E3A8A,100:3C78C8&text=Antonio%20Cavalcante&fontColor=ffffff&fontSize=50&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Full%20Stack%20%C2%B7%20Data%20%C2%B7%20Applied%20AI&descAlignY=58&descSize=18&animation=fadeIn"/>
 
 <div align="center">
 
-<a href="https://portfolio2026-nine-zeta.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=3C78C8&center=true&vCenter=true&width=640&lines=Full-stack+engineer+%E2%80%94+NestJS+%C2%B7+Next.js+%C2%B7+React+Native;Python+for+data%2C+optimization+%26+process+mining;Building+AI+agents+and+multi-agent+pipelines;Automation+with+n8n%2C+LLMs+and+WhatsApp" alt="Full-stack engineer, Python for data, AI agents and automation" /></a>
+<a href="https://portfolio2026-nine-zeta.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=3C78C8&center=true&vCenter=true&width=640&lines=Software+Engineer+%E2%80%94+NestJS+%C2%B7+Next.js+%C2%B7+React+Native;Python+for+data%2C+optimization+%26+process+mining;Applied+AI+agents+and+multi-agent+delivery+pipelines;Architecture%2C+ERP+integrations+and+tech+leadership" alt="Software Engineer — Full Stack, Data and Applied AI" /></a>
 
-**Mid-level Software Engineer at Souv** · Recife, Brazil<br>
-<sub>Technical owner of end-to-end modules from requirements to production deploy.</sub>
+**Software Engineer at Souv** · Recife, Brazil<br>
+<sub>Technical owner of end-to-end systems across product, data and applied AI — from architecture to production deploy.</sub>
 
 <br>
 
@@ -19,10 +19,10 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="200"><h2>~75%</h2><sub>less time spent on fixes<br>with my AI delivery pipeline</sub></td>
+    <td align="center" width="200"><h2>0</h2><sub>defects &amp; rework in A/B test<br>with my AI delivery pipeline</sub></td>
+    <td align="center" width="200"><h2>~96k</h2><sub>factory events analyzed<br>via Python &amp; process mining</sub></td>
     <td align="center" width="200"><h2>70%+</h2><sub>reduction in material losses<br>with a unified ops system</sub></td>
     <td align="center" width="200"><h2>+35%</h2><sub>operational efficiency<br>on the same system</sub></td>
-    <td align="center" width="200"><h2>+15%</h2><sub>customer satisfaction<br>with support automation</sub></td>
   </tr>
 </table>
 
@@ -32,36 +32,36 @@
   <tr>
     <td width="50%" valign="top">
 
-**Product Engineering**
-- REST APIs in **NestJS / Express** with PostgreSQL, Prisma and Firebase
-- Web and mobile apps with **React, Next.js and React Native**
-- Data modeling, integration contracts and authentication
+**Product & Backend Architecture**
+- Production APIs in **NestJS / Node.js** with PostgreSQL, Prisma, Redis and Firebase
+- Web and mobile apps with **Next.js, React and React Native**
+- Transactional integrity, concurrency safety and ERP integrations (**SAP, Protheus, MV/Oracle**)
 
 </td>
     <td width="50%" valign="top">
 
 **Data & Optimization**
-- **APS (Advanced Planning & Scheduling)** platform for an industrial manufacturer
-- **Python / pandas ETL** from SAP and data-warehouse sources
-- **Genetic-algorithm** production scheduler and **process mining (PM4Py)**
+- **APS (Advanced Planning & Scheduling)** platforms for manufacturing plants
+- **Python / pandas ETL** with versioned snapshots from ERP and DW sources
+- **Genetic-algorithm** production scheduling and **process mining (PM4Py)**
 
 </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
 
-**AI & Automation**
-- **AI agents** and LLM features (OpenAI, Gemini, Claude) in production APIs
-- Workflow automation with **n8n** and WhatsApp integrations
+**Applied AI & Agentic Systems**
+- Production **LLM & agent** systems (OpenAI, Gemini function calling, **Claude Code**) with code-enforced guardrails (RBAC, OTP)
 - **Multi-agent delivery pipeline** used daily by the team
+- Controlled A/B benchmarks measuring AI pipeline defects, rework and token cost
 
 </td>
     <td width="50%" valign="top">
 
-**Platform & Leadership**
-- CI/CD with **GitHub Actions + Docker**, deploys on Vercel and Linux VMs (Nginx, SSL)
-- Architecture and team standards, code reviews, mentoring
-- Clean Code, SOLID, Design Patterns, Spec Driven Development
+**Platform & Tech Leadership**
+- CI/CD with **GitHub Actions + Docker**, integration tests on real PostgreSQL, deploys on Vercel & Linux VMs (Nginx, SSL)
+- Architecture standards, security audits, code reviews and junior mentoring
+- Developer hiring workflow built on a custom anti-cheat recruiting platform
 
 </td>
   </tr>
@@ -71,29 +71,33 @@
 
 ### [pipeline-Claude](https://github.com/Carloscavalcante97/pipeline-Claude) · Multi-agent delivery pipeline
 
-One command turns a feature description into reviewed, tested code through specialized **Claude Code subagents**, with gates between every stage. Used daily on production systems, with **~75% less time spent on fixes** compared to a standalone AI agent.
+One command (`/pipeline "<feature>"`) turns a feature request into test-first, independently verified code using **Claude Code** subagents with gates between stages. Used daily in production. In a controlled A/B benchmark on `flash-sales` against a standalone agent: **0 high/medium defects and 0 post-delivery rework** (vs 1 defect and 27 lines of rework) at ~1% token overhead.
 
 ```mermaid
 flowchart LR
-    P([Planner<br/>spec]) --> C([Coder<br/>implementation])
-    C --> S([Simplifier<br/>cuts over-engineering])
-    S --> T([Tester<br/>unit tests])
-    T --> E([E2E Tester<br/>Playwright · API · Maestro])
-    E --> R{Reviewer<br/>read-only}
-    R -- SHIP + human approval --> K([Committer<br/>conventional commits · PR])
-    R -- NEEDS WORK · BLOCK --> P
+    T([Triage]) --> P([Planner<br/>if needed])
+    P --> B([Builder<br/>test-first code])
+    B --> E([E2E<br/>Playwright · API · Maestro])
+    E --> V{Verifier<br/>clean context · hostile tests}
+    V -- SHIP + human approval --> K([Committer & PR<br/>gitflow])
+    V -- NEEDS WORK --> B
 ```
 
-- **Spec first** — open questions halt the run until a human answers.
-- **Separation of duties** — testers never fix code; the Reviewer can't edit anything and issues `SHIP` · `NEEDS WORK` · `BLOCK`.
-- **Auditable** — agents hand off only through files, and every run is archived.
+- **Spec & triage first** — ambiguous requests stop until a human answers.
+- **Adversarial verification** — the Verifier starts with a clean context, writes hostile tests against the running system and issues `SHIP` · `NEEDS WORK` · `BLOCK`.
 - **Human in control** — nothing is committed, pushed or merged without explicit approval.
 
 [![Repo](https://img.shields.io/badge/View_repository-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Carloscavalcante97/pipeline-Claude)
 
-### [stack-cli](https://github.com/Carloscavalcante97/stack-cli) · Full-stack project generator
+### [flash-sales](https://github.com/Carloscavalcante97/flash-sales) · High-concurrency backend & AI pipeline benchmark
 
-CLI that scaffolds production-minded full-stack projects: **NestJS, Express or FastAPI** backends with JWT auth, validation, error handling, health check and dependency wiring; **Next.js or Vite + React** frontends; optional **PostgreSQL** (Prisma / SQLAlchemy) and **Redis** via Docker Compose.
+Backend built around hard distributed-systems invariants (atomic stock reservation via single-statement PostgreSQL CTE, `Idempotency-Key`, TTL expiry, transactional outbox) tested with **200 concurrent orders against real Postgres 17** — zero mocks. Also serves as the controlled A/B lab comparing multi-agent `pipeline-Claude` runs against standalone Claude Code.
+
+[![Repo](https://img.shields.io/badge/View_repository-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Carloscavalcante97/flash-sales)
+
+### [stack-cli](https://github.com/Carloscavalcante97/stack-cli) · Production-ready full-stack generator
+
+CLI that scaffolds production-minded full-stack projects: **NestJS, Express or FastAPI** backends with JWT auth, validation, error handling, health check and DI wiring; **Next.js or Vite + React** frontends; optional **PostgreSQL** (Prisma / SQLAlchemy) and **Redis** via Docker Compose.
 
 [![Repo](https://img.shields.io/badge/View_repository-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Carloscavalcante97/stack-cli)
 
@@ -121,8 +125,9 @@ CLI that scaffolds production-minded full-stack projects: **NestJS, Express or F
   <tr>
     <td><b>Databases</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=postgres,prisma,firebase" alt="PostgreSQL, Prisma, Firebase" />
-      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" alt="SQL Server" />
+      <img src="https://skillicons.dev/icons?i=postgres,prisma,redis,firebase" alt="PostgreSQL, Prisma, Redis, Firebase" />
+      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=sqlserver&logoColor=white" alt="SQL Server" />
+      <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle" />
     </td>
   </tr>
   <tr>
@@ -130,16 +135,16 @@ CLI that scaffolds production-minded full-stack projects: **NestJS, Express or F
     <td>
       <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-      <img src="https://img.shields.io/badge/PM4Py-process_mining-0B7A75?style=flat-square" alt="PM4Py" />
+      <img src="https://img.shields.io/badge/PM4Py-process_mining-0B7A75?style=flat-square&logo=python&logoColor=white" alt="PM4Py" />
       <img src="https://img.shields.io/badge/Genetic_Algorithms-scheduling-6A1B9A?style=flat-square" alt="Genetic Algorithms" />
-      <img src="https://img.shields.io/badge/ETL-SAP_·_DW-0FAAFF?style=flat-square&logo=sap&logoColor=white" alt="ETL from SAP and DW" />
+      <img src="https://img.shields.io/badge/ERP_ETL-SAP_·_Protheus_·_MV-0FAAFF?style=flat-square" alt="ERP ETL" />
     </td>
   </tr>
   <tr>
     <td><b>AI & Automation</b></td>
     <td>
       <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
-      <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square" alt="OpenAI API" />
+      <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
       <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
       <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
       <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
@@ -148,20 +153,20 @@ CLI that scaffolds production-minded full-stack projects: **NestJS, Express or F
   </tr>
   <tr>
     <td><b>DevOps & Cloud</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,azure,nginx,linux,git" alt="Docker, GitHub Actions, Vercel, Azure, Nginx, Linux, Git" /></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,azure,nginx,linux,git,sentry" alt="Docker, GitHub Actions, Vercel, Azure, Nginx, Linux, Git, Sentry" /></td>
   </tr>
 </table>
 
-<sub>Also: C# / .NET · Java / Spring Boot · MySQL · Oracle</sub>
+<sub>Also: C# / .NET · Java / Spring Boot · MySQL · Salesforce</sub>
 
 ## Experience
 
-- **Souv** · Mid-level Software Engineer · `Aug 2026 – Present` — end-to-end web, mobile, data and AI modules; architecture, CI/CD and mentoring.
-- **Souv** · Junior Software Engineer · `Oct 2025 – Aug 2026` — web and mobile applications with React, Next.js, React Native and NestJS.
-- **Denzel Eventos** · Full Stack Developer · `Jan 2025 – May 2025` — unified ops system that **cut material losses by 70%+** and **raised efficiency by 35%**.
-- **Pontes Hotéis** · Development Intern · `Jan 2025 – Oct 2025` — support automation with chatbots, **raising CSAT by 15%**.
+- **Souv** · Software Engineer · `Jul 2026 – Present` — technical owner of end-to-end web, mobile, data and applied AI systems; architecture, CI/CD, security audits, hiring and mentoring.
+- **Souv** · Junior Software Engineer · `Oct 2025 – Jun 2026` — REST APIs (NestJS, Prisma, Firebase) and web/mobile apps (Next.js, React Native) for healthcare and B2B marketplaces.
+- **Denzel Eventos** · Full-Stack Engineer (Contract) · `Jan 2025 – May 2025` — unified ops system that **cut material losses by 70%+** and **raised efficiency by 35%**.
+- **Pontes Hotéis & Resorts** · Software Engineering Intern · `Jan 2025 – Oct 2025` — support chatbots (**+15% CSAT**), Salesforce integrations, .NET maintenance and SQL Server tuning.
 
-<sub>Systems Analysis and Development · Estácio · expected late 2027 · Portuguese (native) · English (advanced) · Full history on [LinkedIn](https://linkedin.com/in/antonio-dev-)</sub>
+<sub>B.Tech in Systems Analysis and Development · Estácio · expected Dec 2027 · Portuguese (native) · English (advanced) · Full history on [LinkedIn](https://linkedin.com/in/antonio-dev-)</sub>
 
 <div align="center">
   <br>
